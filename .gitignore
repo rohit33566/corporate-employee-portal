@@ -1,0 +1,7 @@
+node_modules/
+dist/
+backend/database/portal.db
+backend/database/test-portal.db
+.env
+*.log
+.DS_Store
